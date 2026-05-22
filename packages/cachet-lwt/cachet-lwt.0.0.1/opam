@@ -16,7 +16,7 @@ run-test: [ "dune" "runtest" "-p" name "-j" jobs ]
 
 depends: [
   "ocaml"        {>= "4.14.0"}
-  "dune" {>= "3.5.0" & <= "3.19.1"}
+  "dune" {>= "3.5.0"}
   "lwt" {<= "5.9.1"}
   "cachet"       {= version}
   "alcotest" {with-test & >= "1.8.0" & <= "1.9.0"}

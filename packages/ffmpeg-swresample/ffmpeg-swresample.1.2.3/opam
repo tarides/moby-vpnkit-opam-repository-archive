@@ -10,8 +10,8 @@ depends: [
   "conf-pkg-config" {build & <= "4"}
   "conf-ffmpeg" {build & = "1"}
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "3.6" & <= "3.19.1"}
-  "dune-configurator" {build & <= "3.19.1"}
+  "dune" {>= "3.6"}
+  "dune-configurator" {build}
   "ffmpeg-avutil" {= version}
   "ffmpeg-avcodec" {= version}
   "odoc" {with-doc & <= "3.0.0"}

@@ -17,7 +17,7 @@ build: [
 ]
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
   "cstruct" {=version}
   "ounit" {with-test & <= "2.2.7"}
   "ppxlib" {>= "0.16.0" & <= "0.37.0~5.4preview"}

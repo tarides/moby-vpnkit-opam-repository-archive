@@ -18,7 +18,7 @@ epoch.
 """
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.8" & <= "3.19.1"}
+  "dune" {>= "2.8"}
 ]
 build: [
   ["dune" "subst"] {dev}

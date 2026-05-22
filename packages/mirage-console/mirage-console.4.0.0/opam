@@ -8,7 +8,7 @@ doc: "https://mirage.github.io/mirage-console/"
 bug-reports: "https://github.com/mirage/mirage-console/issues"
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "mirage-device" {= "2.0.0"}
   "mirage-flow" {>= "2.0.0" & < "4.0.0"}
   "lwt" {>= "4.0.0" & <= "5.9.1"}

@@ -8,7 +8,7 @@ homepage: "https://github.com/mirage/irmin"
 bug-reports: "https://github.com/mirage/irmin/issues"
 depends: [
   "ocaml"
-  "dune" {>= "2.9.0" & <= "3.19.1"}
+  "dune" {>= "2.9.0"}
   "irmin" {>= version & <= "3.10.0"}
   "irmin-pack" {= version}
   "ppx_irmin" {= version}

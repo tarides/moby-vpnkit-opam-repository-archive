@@ -14,7 +14,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "1.2" & <= "3.19.1"}
+  "dune" {>= "1.2"}
   "ppx_sexp_conv" {>= "v0.9.0" & <= "v0.17.1"}
   "menhir" {build & <= "20240715"}
   "charrua"       {= version}

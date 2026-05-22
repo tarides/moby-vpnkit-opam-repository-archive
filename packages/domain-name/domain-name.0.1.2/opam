@@ -7,7 +7,7 @@ doc: "https://hannesm.github.io/domain-name/doc"
 bug-reports: "https://github.com/hannesm/domain-name/issues"
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "fmt" {<= "0.10.0"}
   "astring" {<= "0.8.5"}
   "alcotest" {with-test & <= "1.9.0"}

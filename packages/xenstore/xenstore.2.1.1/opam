@@ -13,7 +13,7 @@ doc: "https://mirage.github.io/ocaml-xenstore/"
 bug-reports: "https://github.com/mirage/ocaml-xenstore/issues"
 depends: [
   "ocaml" {>= "4.04.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "cstruct" {>= "3.2.0" & <= "6.2.0"}
   "ppx_cstruct" {>= "3.2.0" & <= "6.2.0"}
   "lwt" {<= "5.9.1"}

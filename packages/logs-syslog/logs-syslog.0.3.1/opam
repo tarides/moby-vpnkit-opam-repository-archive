@@ -9,7 +9,7 @@ license: "ISC"
 
 depends: [
   "ocaml" {>= "4.04.0"}
-  "dune" {>= "1.1.0" & <= "3.19.1"}
+  "dune" {>= "1.1.0"}
   "logs" {<= "0.8.0"}
   "ptime" {<= "1.2.0"}
   "syslog-message" {>= "1.0.0" & < "1.2.0"}

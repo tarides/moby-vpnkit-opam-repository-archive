@@ -22,9 +22,9 @@ license: "ISC"
 homepage: "https://github.com/ocaml/ocaml-lsp"
 bug-reports: "https://github.com/ocaml/ocaml-lsp/issues"
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "jsonrpc" {= version}
-  "dyn" {<= "3.19.1"}
+  "dyn"
   "yojson" {< "3"}
   "ppx_yojson_conv_lib" {>= "v0.14" & <= "v0.17.0"}
   "cinaps" {with-test & <= "v0.15.1"}

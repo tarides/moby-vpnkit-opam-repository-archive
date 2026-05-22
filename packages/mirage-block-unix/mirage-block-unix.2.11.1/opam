@@ -9,7 +9,7 @@ tags:         "org:mirage"
 license:      "ISC"
 depends: [
   "ocaml" {>= "4.03.0" & < "5.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "cstruct" {>= "3.0.0" & <= "6.2.0"}
   "cstruct-lwt" {<= "6.2.0"}
   "mirage-block-lwt" {>= "1.0.0" & = "1.2.0"}

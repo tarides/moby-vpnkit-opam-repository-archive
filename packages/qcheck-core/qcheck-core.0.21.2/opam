@@ -8,7 +8,7 @@ homepage: "https://github.com/c-cube/qcheck/"
 doc: "http://c-cube.github.io/qcheck/"
 bug-reports: "https://github.com/c-cube/qcheck/issues"
 depends: [
-  "dune" {>= "2.8.0" & <= "3.19.1"}
+  "dune" {>= "2.8.0"}
   "base-bytes" {<= "base"}
   "base-unix" {= "base"}
   "alcotest" {with-test & >= "1.2.0" & <= "1.9.0"}

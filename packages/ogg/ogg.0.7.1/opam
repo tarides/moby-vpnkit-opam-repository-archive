@@ -9,8 +9,8 @@ bug-reports: "https://github.com/savonet/ocaml-ogg/issues"
 depends: [
   "conf-libogg" {= "1"}
   "conf-pkg-config" {<= "4"}
-  "dune" {>= "2.8" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "2.8"}
+  "dune-configurator"
   "odoc" {with-doc & <= "3.0.0"}
 ]
 build: [

@@ -21,7 +21,7 @@ bug-reports: "https://github.com/ocaml/opam/issues"
 depends: [
   "ocaml" {>= "4.02.3"}
   "opam-format" {= version}
-  "dune" {>= "1.11.0" & <= "3.19.1"}
+  "dune" {>= "1.11.0"}
 ]
 build: [
   ["./configure" "--disable-checks" "--prefix" prefix]

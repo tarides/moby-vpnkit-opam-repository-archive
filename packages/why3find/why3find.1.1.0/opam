@@ -13,8 +13,8 @@ homepage: "https://git.frama-c.com/pub/why3find"
 doc: "https://git.frama-c.com/pub/why3find"
 bug-reports: "https://git.frama-c.com/pub/why3find/issues"
 depends: [
-  "dune" {>= "3.12" & <= "3.19.1"}
-  "dune-site" {>= "3.12" & <= "3.19.1"}
+  "dune" {>= "3.12"}
+  "dune-site" {>= "3.12"}
   "why3" {>= "1.8.0" & <= "1.8.1"}
   "ocaml" {>= "4.13.0"}
   "yojson" {>= "1.7.0" & <= "3.0.0"}

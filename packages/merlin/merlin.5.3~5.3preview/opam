@@ -13,7 +13,7 @@ build: [
 flags: avoid-version
 available: opam-version >= "2.1.0"
 depends: [
-  "dune" {>= "3.0.0" & <= "3.19.1"}
+  "dune" {>= "3.0.0"}
   "ocaml" {>= "5.3" & < "5.4"}
   "merlin-lib" {= version}
   "dot-merlin-reader" {= version}

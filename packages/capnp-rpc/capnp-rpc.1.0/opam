@@ -18,7 +18,7 @@ depends: [
   "fmt" {<= "0.10.0"}
   "logs" {<= "0.8.0"}
   "asetmap" {<= "0.8.1"}
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "alcotest" {with-test & >= "1.0.1" & <= "1.9.0"}
   "afl-persistent" {with-test & <= "1.4"}
 ]

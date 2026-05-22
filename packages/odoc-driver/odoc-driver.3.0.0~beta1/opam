@@ -34,7 +34,7 @@ documentation for installed packages.
 depends: [
   "ocaml" {>= "5.1.0"}
   "odoc" {= version}
-  "dune" {>= "3.7.0" & <= "3.19.1"}
+  "dune" {>= "3.7.0"}
   "odoc-md" {<= "3.0.0"}
   "bos" {<= "0.2.1"}
   "fpath" {<= "0.7.3"}

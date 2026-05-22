@@ -7,7 +7,7 @@ license: "GPL-2.0-or-later"
 homepage: "https://github.com/savonet/liquidsoap"
 bug-reports: "https://github.com/savonet/liquidsoap/issues"
 depends: [
-  "dune" {>= "3.6" & <= "3.19.1"}
+  "dune" {>= "3.6"}
   "liquidsoap" {= version}
   "odoc" {with-doc & <= "3.0.0"}
 ]

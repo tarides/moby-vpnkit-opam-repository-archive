@@ -24,7 +24,7 @@ depends: [
   "opam-core" {= version}
   "opam-file-format" {>= "2.1.4" & <= "2.2.0~alpha1"}
   "re" {>= "1.9.0" & <= "1.12.0"}
-  "dune" {>= "2.6.0" & <= "3.19.1"}
+  "dune" {>= "2.6.0"}
 ]
 available: opam-version >= "2.1.0"
 flags: avoid-version

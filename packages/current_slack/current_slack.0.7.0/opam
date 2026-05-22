@@ -39,7 +39,7 @@ homepage: "https://github.com/ocurrent/ocurrent"
 doc: "https://ocurrent.github.io/ocurrent/"
 bug-reports: "https://github.com/ocurrent/ocurrent/issues"
 depends: [
-  "dune" {>= "3.3" & <= "3.19.1"}
+  "dune" {>= "3.3"}
   "current" {= version}
   "ocaml" {>= "4.12.0"}
   "cohttp-lwt-unix" {>= "6.0.0" & <= "2.5.2-1"}

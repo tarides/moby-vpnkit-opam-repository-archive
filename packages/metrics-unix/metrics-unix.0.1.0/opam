@@ -14,7 +14,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "1.4" & <= "3.19.1"}
+  "dune" {>= "1.4"}
   "fmt" {>= "0.8.5" & <= "0.10.0"}
   "uuidm" {>= "0.9.6" & <= "0.9.10"}
   "metrics" {< "0.5"} # should have been "= version" but to avoid breaking lock files and stuff..

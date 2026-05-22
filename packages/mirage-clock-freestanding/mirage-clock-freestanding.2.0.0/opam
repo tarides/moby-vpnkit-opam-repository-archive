@@ -15,8 +15,8 @@ MirageOS.
 """
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {<= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune"
+  "dune-configurator"
   "mirage-clock" {>= "1.2.0" & < "3.0.0"}
   "mirage-clock-lwt" {>= "1.2.0" & <= "2.0.0"}
   "lwt" {<= "5.9.1"}

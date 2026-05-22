@@ -31,7 +31,7 @@ doc: "https://mirage.github.io/ocaml-dns/"
 bug-reports: "https://github.com/mirage/ocaml-dns/issues"
 depends: [
   "ocaml" {>= "4.03.0" & < "5.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "cstruct" {>= "3.0.2" & < "6.0.0"}
   "ppx_cstruct" {<= "6.2.0"}
   "re" {>= "1.7.2" & <= "1.12.0"}

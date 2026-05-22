@@ -19,7 +19,7 @@ bug-reports: "https://github.com/mirage/hacl/issues"
 depends: [
   "benchmark" {with-test & <= "1.7"}
   "cstruct" {>= "3.5.0" & < "6.1.0"}
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "eqaf" {<= "0.10"}
   "hex" {with-test & <= "1.5.0"}
   "alcotest" {with-test & <= "1.9.0"}

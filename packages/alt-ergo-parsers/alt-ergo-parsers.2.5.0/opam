@@ -15,7 +15,7 @@ available: opam-version >= "2.1.0"
 flags: [ avoid-version ]
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "alt-ergo-lib" {= version}
   "psmt2-frontend" {>= "0.4" & <= "0.4.0"}
   "menhir" {<= "20240715"}

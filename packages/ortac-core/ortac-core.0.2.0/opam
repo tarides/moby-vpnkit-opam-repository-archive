@@ -22,10 +22,10 @@ homepage: "https://github.com/ocaml-gospel/ortac"
 doc: "https://ocaml-gospel.github.io/ortac/ortac-core/"
 bug-reports: "https://github.com/ocaml-gospel/ortac/issues"
 depends: [
-  "dune" {>= "3.8" & <= "3.19.1"}
+  "dune" {>= "3.8"}
   "ocaml" {>= "4.12.0"}
-  "dune-build-info" {<= "3.19.1"}
-  "dune-site" {<= "3.19.1"}
+  "dune-build-info"
+  "dune-site"
   "cmdliner" {>= "1.1.0" & <= "1.3.0"}
   "fmt" {<= "0.10.0"}
   "ppxlib" {>= "0.26.0" & <= "0.37.0~5.4preview"}

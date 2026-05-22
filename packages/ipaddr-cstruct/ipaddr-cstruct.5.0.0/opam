@@ -9,7 +9,7 @@ doc: "https://mirage.github.io/ocaml-ipaddr/"
 bug-reports: "https://github.com/mirage/ocaml-ipaddr/issues"
 depends: [
   "ocaml" {>= "4.04.0"}
-  "dune" {>= "1.9" & <= "3.19.1"}
+  "dune" {>= "1.9"}
   "ipaddr" {= version}
   "cstruct" {< "6.1.0"}
 ]

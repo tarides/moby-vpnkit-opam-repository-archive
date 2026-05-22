@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.06.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "lwt" {>= "2.4.3" & <= "5.9.1"}
   "duration" {<= "0.2.1"}
   "mirage-runtime" {>= "3.7.0" & <= "4.9.0"}

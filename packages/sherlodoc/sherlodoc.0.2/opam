@@ -7,7 +7,7 @@ license: "MIT"
 homepage: "https://github.com/art-w/sherlodoc"
 bug-reports: "https://github.com/art-w/sherlodoc/issues"
 depends: [
-  "dune" {>= "3.5" & <= "3.19.1"}
+  "dune" {>= "3.5"}
   "ocaml" {>= "4.0.8"}
   "odoc" {>= "2.4.0" & < "2.9.0"}
   "base64" {= "3.5.1"}

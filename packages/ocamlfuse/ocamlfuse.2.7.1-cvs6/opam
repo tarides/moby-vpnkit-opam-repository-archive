@@ -14,7 +14,7 @@ depends: [
   "base-threads" {= "base"}
   "base-unix" {= "base"}
   "camlidl" {<= "1.13"}
-  "dune" {>= "1.6" & <= "3.19.1"}
+  "dune" {>= "1.6"}
   "dune-configurator" {< "2.6"}
   "conf-libfuse" {= "1"}
 ]

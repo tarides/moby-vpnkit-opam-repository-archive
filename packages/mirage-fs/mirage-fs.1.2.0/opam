@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "fmt" {<= "0.10.0"}
   "mirage-device" {>= "1.0.0" & < "2.0.0"}
 ]

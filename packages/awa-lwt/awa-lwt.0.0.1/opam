@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "awa" {= version}
   "cstruct" {>= "3.2.0" & <= "6.2.0"}
   "mtime" {<= "2.1.0"}

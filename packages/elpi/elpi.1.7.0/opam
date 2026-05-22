@@ -22,7 +22,7 @@ depends: [
   "re" {>= "1.7.2" & <= "1.12.0"}
   "ANSITerminal" {with-test & <= "0.8.5"}
   "cmdliner" {with-test & <= "1.3.0"}
-  "dune" {>= "1.6" & <= "3.19.1"}
+  "dune" {>= "1.6"}
   "conf-time" {with-test & = "1"}
 ]
 synopsis: "ELPI - Embeddable λProlog Interpreter"

@@ -12,7 +12,7 @@ doc: "https://mirage.github.io/ocaml-gnt/"
 bug-reports: "https://github.com/mirage/ocaml-gnt/issues"
 depends: [
   "ocaml" {>= "4.08.0" & < "5.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "xen-gnt" {= version}
   "conf-xen" {= "1"}
 ]

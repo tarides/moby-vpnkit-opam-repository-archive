@@ -7,7 +7,7 @@ license: "LGPL-2.0-only WITH OCaml-LGPL-linking-exception"
 homepage: "https://gitlab.inria.fr/fpottier/oma/"
 bug-reports: "https://gitlab.inria.fr/fpottier/oma/-/issues"
 depends: [
-  "dune" {>= "3.8" & <= "3.19.1"}
+  "dune" {>= "3.8"}
   "ocaml" {>= "4.12"}
   "odoc" {with-doc & <= "3.0.0"}
 ]

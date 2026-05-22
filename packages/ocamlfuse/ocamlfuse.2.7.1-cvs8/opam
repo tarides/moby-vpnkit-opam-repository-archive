@@ -17,13 +17,13 @@ authors: [
 license: "GPL-1.0-or-later"
 bug-reports: "https://github.com/astrada/ocamlfuse/issues"
 depends: [
-  "dune" {>= "3.7" & <= "3.19.1"}
+  "dune" {>= "3.7"}
   "ocaml" {>= "4.02.3"}
   "base-bigarray" {= "base"}
   "base-threads" {= "base"}
   "base-unix" {= "base"}
   "camlidl" {<= "1.13"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune-configurator"
   "conf-libfuse" {= "1"}
   "odoc" {with-doc & <= "3.0.0"}
 ]

@@ -15,7 +15,7 @@ MirageOS.
 """
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "mirage-clock" {= version}
 ]
 conflicts: [

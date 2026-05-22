@@ -27,7 +27,7 @@ doc: "https://avsm.github.io/ocaml-dockerfile/doc"
 bug-reports: "https://github.com/avsm/ocaml-dockerfile/issues"
 depends: [
   "ocaml" {>= "4.02.3"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "dockerfile" {>= "3.0.0" & <= "8.2.8"}
   "ocaml-version" {>= "1.0.0" & <= "4.0.1"}
   "cmdliner" {<= "1.3.0"}

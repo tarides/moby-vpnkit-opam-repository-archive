@@ -9,7 +9,7 @@ license: "ISC"
 synopsis: "Address Resolution Protocol for MirageOS"
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "mirage-time-lwt" {<= "1.3.0"}
   "mirage-protocols-lwt" {< "2.0.0"}
   "ethernet" {< "2.0.0"}

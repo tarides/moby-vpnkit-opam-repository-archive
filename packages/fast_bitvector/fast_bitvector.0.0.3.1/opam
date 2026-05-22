@@ -8,7 +8,7 @@ tags: ["bitvector" "bitset"]
 homepage: "https://github.com/engineeredabstraction/fast_bitvector"
 bug-reports: "https://github.com/engineeredabstraction/fast_bitvector/issues"
 depends: [
-  "dune" {>= "3.18" & <= "3.19.1"}
+  "dune" {>= "3.18"}
   "ocaml" {>= "5.1.0"}
   "ocaml_intrinsics_kernel" {<= "v0.17.1"}
   "ppx_sexp_conv" {<= "v0.17.1"}

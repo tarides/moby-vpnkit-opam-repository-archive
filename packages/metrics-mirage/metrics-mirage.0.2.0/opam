@@ -14,7 +14,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "1.4" & <= "3.19.1"}
+  "dune" {>= "1.4"}
   "metrics" {=version}
   "metrics-influx" {= version}
   "ipaddr" {<= "5.6.0"}

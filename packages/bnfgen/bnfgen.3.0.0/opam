@@ -22,7 +22,7 @@ bug-reports: "https://github.com/dmbaturin/bnfgen/issues"
 depends: [
   "ocaml" {>= "4.08"}
   "menhir" {>= "20180523" & <= "20240715"}
-  "dune" {>= "1.9.0" & <= "3.19.1"}
+  "dune" {>= "1.9.0"}
 ]
 build: [
   ["dune" "subst"] {dev}

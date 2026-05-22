@@ -19,8 +19,8 @@ build: [
 
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.9.0" & <= "3.19.1"}
-  "dune" {with-test & >= "3.0.0" & <= "3.19.1"}
+  "dune" {>= "2.9.0"}
+  "dune" {with-test & >= "3.0.0"}
   "ipaddr" {>= "5.0.0" & <= "5.6.0"}
   "functoria" {= version}
   "bos" {<= "0.2.1"}

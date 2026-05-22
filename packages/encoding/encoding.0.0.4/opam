@@ -9,7 +9,7 @@ homepage: "https://github.com/formalsec/encoding"
 doc: "https://formalsec.github.io/encoding/encoding/index.html"
 bug-reports: "https://github.com/formalsec/encoding/issues"
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "ocaml" {>= "4.14.0"}
   "ocaml_intrinsics" {<= "v0.17.0"}
   "z3" {>= "4.12.2" & < "4.13"}

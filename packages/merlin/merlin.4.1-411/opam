@@ -11,7 +11,7 @@ build: [
 ]
 depends: [
   "ocaml" {>= "4.11" & < "4.12"}
-  "dune" {>= "2.7.0" & <= "3.19.1"}
+  "dune" {>= "2.7.0"}
   "dot-merlin-reader" {>= "4.0" & <= "5.4.1-503"}
   "yojson" {>= "1.6.0" & < "2.0.0"}
   "conf-jq" {with-test & = "1"}

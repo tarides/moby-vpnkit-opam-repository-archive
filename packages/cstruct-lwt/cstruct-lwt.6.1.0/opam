@@ -16,7 +16,7 @@ build: [
 depends: [
   "ocaml" {>= "4.08.0"}
   "base-unix" {= "base"}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
   "lwt" {<= "5.9.1"}
   "cstruct" {=version}
 ]

@@ -10,7 +10,7 @@ homepage: "https://github.com/mirage/alcotest"
 doc: "https://mirage.github.io/alcotest"
 bug-reports: "https://github.com/mirage/alcotest/issues"
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "alcotest" {= version}
   "js_of_ocaml-compiler" {>= "3.11.0" & <= "6.0.1"}
   "conf-npm" {with-test & = "1"}

@@ -31,7 +31,7 @@ homepage: "https://github.com/ocaml/camlp-streams"
 bug-reports: "https://github.com/ocaml/camlp-streams/issues"
 license: "LGPL-2.1-only WITH OCaml-LGPL-linking-exception"
 depends: [
-  "dune" {>= "2.5" & <= "3.19.1"}
+  "dune" {>= "2.5"}
   "ocaml" {>= "5.0"}
 ]
 build: [

@@ -19,7 +19,7 @@ Please see <https://mirage.io> for a self-hosted explanation
 and instructions on how to use this library."""
 depends: [
   "ocaml" {>= "4.05.0"}
-  "dune" {>= "1.1.0" & <= "3.19.1"}
+  "dune" {>= "1.1.0"}
   "mirage-flow" {>= "2.0.0" & <= "5.0.0"}
   "mirage-channel" {>= "4.0.0" & <= "5.0.0"}
   "conduit" {>= "2.0.2" & < "2.3.0"}

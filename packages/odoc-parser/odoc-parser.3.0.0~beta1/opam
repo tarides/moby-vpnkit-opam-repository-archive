@@ -13,7 +13,7 @@ dev-repo: "git+https://github.com/ocaml/odoc.git"
 doc: "https://ocaml.github.io/odoc/odoc_parser"
 flags: [ avoid-version ]
 depends: [
-  "dune" {>= "3.7" & <= "3.19.1"}
+  "dune" {>= "3.7"}
   "ocaml" {>= "4.02.0" & < "5.4"}
   "astring" {<= "0.8.5"}
   "result" {= "1.5"}

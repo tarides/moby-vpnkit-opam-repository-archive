@@ -8,7 +8,7 @@ homepage: "https://github.com/mirage/alcotest"
 doc: "https://mirage.github.io/alcotest"
 bug-reports: "https://github.com/mirage/alcotest/issues"
 depends: [
-  "dune" {>= "2.8" & <= "3.19.1"}
+  "dune" {>= "2.8"}
   "re" {with-test & <= "1.12.0"}
   "cmdliner" {with-test & >= "1.1.0" & <= "1.3.0"}
   "fmt" {<= "0.10.0"}

@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "mirage-fs" {>= "1.0.0" & < "3.0.0"}
   "mirage-kv" {>= "1.1.0" & <= "6.1.1"}
   "mirage-kv-lwt" {< "2.0.0"}

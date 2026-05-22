@@ -23,7 +23,7 @@ homepage: "https://github.com/ocaml/ocaml-lsp"
 bug-reports: "https://github.com/ocaml/ocaml-lsp/issues"
 flags: avoid-version
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "jsonrpc" {= version}
   "yojson" {< "3"}
   "ppx_yojson_conv_lib" {>= "v0.14" & <= "v0.17.0"}

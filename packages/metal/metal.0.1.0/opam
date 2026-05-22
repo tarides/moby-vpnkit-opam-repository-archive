@@ -13,7 +13,7 @@ doc: "https://github.com/lukstafi/ocaml-metal/blob/main/README.md"
 bug-reports: "https://github.com/lukstafi/ocaml-metal/issues"
 depends: [
   "ocaml" {>= "4.14"}
-  "dune" {>= "3.18" & <= "3.19.1"}
+  "dune" {>= "3.18"}
   "ctypes" {>= "0.14.0" & <= "0.23.0"}
   "ctypes-foreign" {<= "0.23.0"}
   "sexplib0" {<= "v0.17.0"}

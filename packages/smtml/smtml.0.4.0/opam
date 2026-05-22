@@ -17,8 +17,8 @@ doc: "https://formalsec.github.io/smtml/smtml/index.html"
 bug-reports: "https://github.com/formalsec/smtml/issues"
 depends: [
   "cmdliner" {>= "1.2.0" & < "2.0.0" & <= "1.3.0"}
-  "dune" {>= "3.10" & <= "3.19.1"}
-  "dune-glob" {with-test & <= "3.19.1"}
+  "dune" {>= "3.10"}
+  "dune-glob" {with-test}
   "dolmen" {= "0.10"}
   "dolmen_type" {= "0.10"}
   "dolmen_model" {= "0.10"}

@@ -31,7 +31,7 @@ depends: [
   "cohttp-lwt-unix" {>= "2.2.0" & <= "2.5.2-1"}
   "tyxml" {<= "4.6.0"}
   "routes" {>= "0.8.0" & < "2.0.0"}
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "conf-graphviz" {= "0.1"}
   "astring" {= "0.8.5"}
   "conduit-lwt-unix" {>= "2.2.2" & <= "8.0.0"}

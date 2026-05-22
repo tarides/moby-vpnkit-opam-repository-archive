@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "5.0.0"}
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "tls" {= version}
   "mirage-crypto-rng" {>= "1.0.0" & <= "2.0.1"}
   "mirage-crypto-rng-eio" {with-test & >= "1.0.0" & < "1.2.0"}

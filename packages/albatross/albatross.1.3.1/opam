@@ -8,8 +8,8 @@ license: "ISC"
 available: os != "macos"
 depends: [
   "ocaml" {>= "4.10.0"}
-  "dune" {<= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune"
+  "dune-configurator"
   "conf-pkg-config" {build & <= "4"}
   "conf-libnl3" {os = "linux" & = "1"}
   "lwt" {>= "3.0.0" & <= "5.9.1"}

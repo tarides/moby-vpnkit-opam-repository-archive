@@ -18,7 +18,7 @@ build: [
 
 depends: [
   "ocaml"             {>= "4.08.0"}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
   "dkim"              {= version}
   "base-unix" {= "base"}
   "cmdliner" {>= "1.1.0" & <= "1.3.0"}

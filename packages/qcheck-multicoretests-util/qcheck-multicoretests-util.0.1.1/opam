@@ -12,7 +12,7 @@ tags: ["test" "property" "qcheck" "quickcheck" "multicore" "non-determinism"]
 homepage: "https://github.com/ocaml-multicore/multicoretests"
 bug-reports: "https://github.com/ocaml-multicore/multicoretests/issues"
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "base-domains" {= "base"}
   "qcheck-core" {>= "0.20" & <= "0.25"}
   "odoc" {with-doc & <= "3.0.0"}

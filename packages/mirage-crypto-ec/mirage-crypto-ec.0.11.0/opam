@@ -25,10 +25,10 @@ homepage: "https://github.com/mirage/mirage-crypto"
 doc: "https://mirage.github.io/mirage-crypto/doc"
 bug-reports: "https://github.com/mirage/mirage-crypto/issues"
 depends: [
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "ocaml" {>= "4.08.0"}
   "cstruct" {>= "6.0.0" & <= "6.2.0"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune-configurator"
   "eqaf" {>= "0.7" & <= "0.10"}
   "mirage-crypto" {=version}
   "mirage-crypto-rng" {=version}

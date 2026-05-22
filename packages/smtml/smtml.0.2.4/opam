@@ -9,7 +9,7 @@ homepage: "https://github.com/formalsec/smtml"
 doc: "https://formalsec.github.io/smtml/smtml/index.html"
 bug-reports: "https://github.com/formalsec/smtml/issues"
 depends: [
-  "dune" {>= "3.10" & <= "3.19.1"}
+  "dune" {>= "3.10"}
   "ocaml" {>= "4.14.0"}
   "prelude" {= "0.3"}
   "ocaml_intrinsics" {<= "v0.17.0"}

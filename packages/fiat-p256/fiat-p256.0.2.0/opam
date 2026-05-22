@@ -25,8 +25,8 @@ depends: [
   "benchmark" {with-test & <= "1.7"}
   "bigarray-compat" {<= "1.1.0"}
   "cstruct" {>= "3.5.0" & < "6.1.0"}
-  "dune" {>= "1.6.0" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "1.6.0"}
+  "dune-configurator"
   "hex" {<= "1.5.0"}
   "ppx_deriving_yojson" {with-test & <= "3.10.0"}
   "rresult" {with-test & <= "0.7.0"}

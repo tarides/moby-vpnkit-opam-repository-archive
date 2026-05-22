@@ -7,7 +7,7 @@ bug-reports: "https://github.com/UnixJunkie/parany/issues"
 dev-repo: "git+https://github.com/UnixJunkie/parany.git"
 depends: [
   "ocaml"
-  "dune" {>= "1.6.0" & <= "3.19.1"}
+  "dune" {>= "1.6.0"}
   "base-unix" {= "base"}
   "ocamlnet" {<= "4.1.9-2"}
   "setcore" {<= "1.0.2"}

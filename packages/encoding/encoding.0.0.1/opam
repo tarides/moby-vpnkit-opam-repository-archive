@@ -8,7 +8,7 @@ license: "GPL-3.0-only"
 homepage: "https://github.com/formalsec/encoding"
 bug-reports: "https://github.com/formalsec/encoding/issues"
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "ocaml" {>= "5.1.0"}
   "z3" {>= "4.11.2" & < "4.13"}
   "menhir" {<= "20240715"}

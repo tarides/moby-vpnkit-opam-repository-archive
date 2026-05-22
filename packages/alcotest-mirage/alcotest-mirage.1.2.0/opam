@@ -8,7 +8,7 @@ homepage: "https://github.com/mirage/alcotest"
 doc: "https://mirage.github.io/alcotest"
 bug-reports: "https://github.com/mirage/alcotest/issues"
 depends: [
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "ocaml" {>= "4.03.0"}
   "alcotest" {= version}
   "mirage-clock" {>= "2.0.0" & <= "4.2.0"}

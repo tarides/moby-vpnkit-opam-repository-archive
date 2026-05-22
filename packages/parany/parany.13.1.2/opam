@@ -7,7 +7,7 @@ bug-reports: "https://github.com/UnixJunkie/parany/issues"
 dev-repo: "git+https://github.com/UnixJunkie/parany.git"
 depends: [
   "domainslib" {>= "0.5.0" & <= "0.5.2"}
-  "dune" {>= "1.6.0" & <= "3.19.1"}
+  "dune" {>= "1.6.0"}
   "ocaml" {>= "5.0.0"}
 ]
 build: [

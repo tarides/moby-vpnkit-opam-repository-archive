@@ -14,7 +14,7 @@ dev-repo: "git+https://github.com/ocaml-doc/odoc-parser.git"
 # involving odoc. Since odoc depends on this package, this doesn't work.
 doc: "https://ocaml-doc.github.io/odoc-parser/"
 depends: [
-  "dune" {>= "2.8" & <= "3.19.1"}
+  "dune" {>= "2.8"}
   "ocaml" {>= "4.02.0" & < "5.0"}
   "astring" {<= "0.8.5"}
   "result" {= "1.5"}

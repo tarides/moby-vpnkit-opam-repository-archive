@@ -14,7 +14,7 @@ build: [ ["dune" "subst"] {dev}
 
 depends: [
   "base-domains" {= "base"}
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "eio" {>= "0.3" & < "0.12"}
   "cstruct" {>= "6.0.0" & <= "6.2.0"}
   "logs" {<= "0.8.0"}

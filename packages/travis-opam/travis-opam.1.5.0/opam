@@ -11,7 +11,7 @@ homepage: "https://github.com/ocaml/ocaml-ci-scripts"
 doc: "https://ocaml.github.io/ocaml-ci-scripts/"
 bug-reports: "https://github.com/ocaml/ocaml-ci-scripts/issues"
 depends: [
-  "dune" {<= "3.19.1"}
+  "dune"
   "ocaml" {< "5.0"}
   "jsonm" {build & <= "1.0.2"}
   "opam-file-format" {build & <= "2.2.0~alpha1"}

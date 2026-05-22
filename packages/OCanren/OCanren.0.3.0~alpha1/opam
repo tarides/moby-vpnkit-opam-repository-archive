@@ -21,9 +21,9 @@ license: "LGPL-2.1-only"
 homepage: "https://github.com/JetBrains-Research/OCanren"
 bug-reports: "https://github.com/JetBrains-Research/OCanren/issues"
 depends: [
-  "dune" {>= "2.8" & <= "3.19.1"}
+  "dune" {>= "2.8"}
   "ocaml" {>= "4.10"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune-configurator"
   "ocamlfind" {<= "1.9.8"}
   "camlp5" {>= "8.00.02" & <= "8.03.05"}
   "logger-p5" {<= "0.4.5"}

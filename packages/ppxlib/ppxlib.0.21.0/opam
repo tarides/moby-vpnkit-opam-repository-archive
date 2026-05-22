@@ -15,7 +15,7 @@ run-test: [
 ]
 depends: [
   "ocaml"                   {>= "4.04.1" & < "4.13"}
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "ocaml-compiler-libs" {>= "v0.11.0" & <= "v0.17.0"}
   "ocaml-migrate-parsetree" {>= "2.1.0" & <= "2.4.0"}
   "ppx_derivers" {>= "1.0" & <= "1.2.1"}

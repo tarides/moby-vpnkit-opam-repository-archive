@@ -24,8 +24,8 @@ authors: [
 
 depends: [
   "ocaml"     { >= "4.10" }
-  "dune" {>= "2.5" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "2.5"}
+  "dune-configurator"
   "ocamlfind" {<= "1.9.8"}
   "camlp5" {>= "8.00.02" & <= "8.03.05"}
   "logger-p5" {= "0.4.5"}

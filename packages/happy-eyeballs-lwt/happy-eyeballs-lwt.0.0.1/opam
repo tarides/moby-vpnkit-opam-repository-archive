@@ -8,7 +8,7 @@ license: "ISC"
 
 depends: [
   "ocaml" {>= "4.10.0"}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
   "happy-eyeballs" {=version}
   "cmdliner" {<= "1.3.0"}
   "duration" {<= "0.2.1"}

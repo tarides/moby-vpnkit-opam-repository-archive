@@ -15,7 +15,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.10.0"}
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "mirage-crypto" {>= "1.0.0" & <= "2.0.1"}
   "mirage-crypto-rng" {>= "1.2.0" & <= "2.0.1"}
   "mirage-crypto-pk" {<= "2.0.1"}

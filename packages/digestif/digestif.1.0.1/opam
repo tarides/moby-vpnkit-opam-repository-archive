@@ -40,7 +40,7 @@ install:  [
 
 depends: [
   "ocaml"          {>= "4.03.0"}
-  "dune" {>= "2.6.0" & <= "3.19.1"}
+  "dune" {>= "2.6.0"}
   "conf-pkg-config" {build & <= "4"}
   "eqaf" {<= "0.10"}
   "base-bytes" {<= "base"}

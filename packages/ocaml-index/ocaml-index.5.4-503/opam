@@ -8,7 +8,7 @@ license: "MIT"
 homepage: "https://github.com/ocaml/merlin/ocaml-index"
 bug-reports: "https://github.com/ocaml/merlin/issues"
 depends: [
-  "dune" {>= "3.0.0" & <= "3.19.1"}
+  "dune" {>= "3.0.0"}
   "ocaml" {>= "5.3"}
   "merlin-lib" {= version}
   "odoc" {with-doc & <= "3.0.0"}

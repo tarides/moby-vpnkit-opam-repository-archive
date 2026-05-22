@@ -12,7 +12,7 @@ build: [
 
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "cstruct" {>= "3.0.0" & < "6.1.0"}
   "ppx_sexp_conv" {<= "v0.17.1"}
   "ppx_cstruct" {<= "6.2.0"}

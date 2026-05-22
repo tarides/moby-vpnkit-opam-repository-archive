@@ -19,7 +19,7 @@ build: [
   ["dune" "runtest" "-p" name] {with-test}
 ]
 depends: [
-  "dune" {<= "3.19.1"}
+  "dune"
   "cstruct" {>= "1.0.1" & <= "6.2.0"}
   "lwt" {>= "2.4.3" & <= "5.9.1"}
   "mirage-net-lwt" {= "2.0.0"}

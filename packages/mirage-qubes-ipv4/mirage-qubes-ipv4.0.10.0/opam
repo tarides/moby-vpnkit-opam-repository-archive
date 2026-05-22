@@ -13,7 +13,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "mirage-qubes" {= version}
   "tcpip" { >= "8.1.0" & < "8.2.0"}
   "ethernet" {>= "3.0.0" & <= "3.2.0"}

@@ -15,7 +15,7 @@ depends: [
   "base-threads" {build & = "base"}
   "camlidl" {build & <= "1.13"}
   "gapi-ocaml" {>= "0.3.18" & < "0.4.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "ocamlfuse" {>= "2.7.1-cvs6" & <= "2.7.1-cvs13"}
   "cryptokit" {<= "1.20"}
   "extlib" {< "1.7.8"}

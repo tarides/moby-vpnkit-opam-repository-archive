@@ -15,7 +15,7 @@ build: [
   ["dune" "runtest" "-p" name "-j" jobs] {with-test}
 ]
 depends: [
-  "dune" {>= "2.8.0" & <= "3.19.1"}
+  "dune" {>= "2.8.0"}
   "base-unix" {= "base"}
   "alcotest" {with-test & >= "1.2.0" & <= "1.9.0"}
   "odoc" {with-doc & <= "3.0.0"}

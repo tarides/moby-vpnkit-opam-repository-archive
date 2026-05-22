@@ -9,8 +9,8 @@ doc: "https://mirage.github.io/io-page/"
 depends: [
   "ocaml" {>= "4.03.0"}
   "io-page" {>="2.1.0" & < "3.0.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "1.0"}
+  "dune-configurator"
   "cstruct" {>= "2.0.0" & <= "6.2.0"}
   "mirage-xen-ocaml" {<= "3.3.3"}
 ]

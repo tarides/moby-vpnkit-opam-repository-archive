@@ -20,13 +20,13 @@ homepage: "https://github.com/mirage/fiat"
 doc: "https://mirage.github.io/fiat/doc"
 bug-reports: "https://github.com/mirage/fiat/issues"
 depends: [
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "alcotest" {with-test & < "1.4.0"}
   "asn1-combinators" {with-test & < "0.3.0" & <= "0.2.0-1"}
   "benchmark" {with-test & <= "1.7"}
   "bigarray-compat" {<= "1.1.0"}
   "cstruct" {>= "3.5.0" & < "6.1.0"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune-configurator"
   "eqaf" {>= "0.7" & < "0.10"}
   "hex" {>= "1.4.0" & <= "1.5.0"}
   "conf-pkg-config" {build & <= "4"}

@@ -19,7 +19,7 @@ homepage: "https://github.com/ocaml-ppx/ppxlib"
 doc: "https://ocaml-ppx.github.io/ppxlib/"
 bug-reports: "https://github.com/ocaml-ppx/ppxlib/issues"
 depends: [
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "ocaml" {>= "4.04.1" & < "5.2.0" & != "5.1.0~alpha1"}
   "ocaml" {with-test & < "5.1.0~alpha2"}
   "ocaml-compiler-libs" {>= "v0.11.0" & <= "v0.17.0"}

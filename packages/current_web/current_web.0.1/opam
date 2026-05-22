@@ -26,7 +26,7 @@ depends: [
   "prometheus-app" {< "1.2"}
   "cohttp-lwt-unix" {>= "2.2.0" & <= "2.5.2-1"}
   "tyxml" {<= "4.6.0"}
-  "dune" {>= "1.9" & <= "3.19.1"}
+  "dune" {>= "1.9"}
   "conduit" {< "7.0.0"}
 ]
 url {

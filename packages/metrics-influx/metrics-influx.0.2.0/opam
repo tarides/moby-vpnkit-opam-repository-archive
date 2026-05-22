@@ -14,7 +14,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "1.4" & <= "3.19.1"}
+  "dune" {>= "1.4"}
   "ocaml" {>= "4.05.0"}
   "metrics" {= version}
   "astring" {<= "0.8.5"}

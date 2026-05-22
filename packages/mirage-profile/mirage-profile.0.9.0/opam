@@ -8,7 +8,7 @@ doc: "https://mirage.github.io/mirage-profile/"
 bug-reports: "https://github.com/mirage/mirage-profile/issues"
 depends: [
   "ocaml" {>= "4.03.0"}
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "cstruct" {>= "3.0.0" & <= "6.2.0"}
   "ppx_cstruct" {build & <= "6.2.0"}
   "ocplib-endian" {<= "1.2"}

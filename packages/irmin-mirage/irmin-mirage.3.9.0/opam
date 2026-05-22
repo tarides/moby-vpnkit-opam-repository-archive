@@ -13,7 +13,7 @@ build: [
 ]
 
 depends: [
-  "dune" {>= "2.9.0" & <= "3.19.1"}
+  "dune" {>= "2.9.0"}
   "irmin"      {= version}
   "fmt" {<= "0.10.0"}
   "ptime" {<= "1.2.0"}

@@ -13,7 +13,7 @@ This package provides OCaml bindings to the C implementation library.
 """
 depends: [
   "ocaml"
-  "dune" {>= "1.10" & <= "3.19.1"}
+  "dune" {>= "1.10"}
   "ctypes" {<= "0.23.0"}
   "sys-socket" {= "1.0.0"}
 ]

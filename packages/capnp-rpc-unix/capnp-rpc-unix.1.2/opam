@@ -20,7 +20,7 @@ depends: [
   "logs" {<= "0.8.0"}
   "extunix" {<= "0.4.4"}
   "base64" {>= "3.0.0" & <= "3.5.1"}
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "alcotest" {>= "1.0.1" & with-test & <= "1.9.0"}
   "alcotest-lwt" {>= "1.0.1" & with-test & <= "1.9.0"}
   "mirage-crypto-rng" {>= "0.7.0" & < "0.11.0"}

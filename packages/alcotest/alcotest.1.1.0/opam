@@ -18,7 +18,7 @@ homepage: "https://github.com/mirage/alcotest"
 doc: "https://mirage.github.io/alcotest"
 bug-reports: "https://github.com/mirage/alcotest/issues"
 depends: [
-  "dune" {>= "2.0" & <= "3.19.1"}
+  "dune" {>= "2.0"}
   "ocaml" {>= "4.03.0"}
   "fmt" {>= "0.8.6" & <= "0.10.0"}
   "astring" {<= "0.8.5"}

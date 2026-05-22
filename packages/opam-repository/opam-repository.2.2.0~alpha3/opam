@@ -23,7 +23,7 @@ bug-reports: "https://github.com/ocaml/opam/issues"
 depends: [
   "ocaml" {>= "4.08.0"}
   "opam-format" {= version}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
 ]
 flags: avoid-version
 available: opam-version >= "2.1.0"

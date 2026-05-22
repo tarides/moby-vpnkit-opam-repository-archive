@@ -9,7 +9,7 @@ license: "ISC"
 
 depends: [
   "ocaml" {>= "4.04.2"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "alcotest" {with-test & <= "1.9.0"}
   "crowbar" {with-test & <= "0.2.1"}
 ]

@@ -27,7 +27,7 @@ build: [
 depends: [
   "ocaml" {>= "4.02.3"}
   "opam-format" {= version}
-  "dune" {>= "1.11.0" & <= "3.19.1"}
+  "dune" {>= "1.11.0"}
 ]
 url {
   src: "https://github.com/ocaml/opam/archive/2.1.0-rc.tar.gz"

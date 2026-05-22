@@ -31,7 +31,7 @@ depends: [
   "cinaps" {with-test & <= "v0.15.1"}
   "ppx_expect" {with-test & >= "v0.14.0" & <= "v0.17.3"}
   "ocaml" {>= "4.06" & < "4.12"}
-  "dune" {>= "2.5" & <= "3.19.1"}
+  "dune" {>= "2.5"}
 ]
 dev-repo: "git+https://github.com/ocaml/ocaml-lsp.git"
 build: [

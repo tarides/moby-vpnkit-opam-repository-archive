@@ -12,8 +12,8 @@ license: "GPL-2.0-only"
 homepage: "https://github.com/savonet/ocaml-srt"
 bug-reports: "https://github.com/savonet/ocaml-srt/issues"
 depends: [
-  "dune" {> "2.0" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {> "2.0"}
+  "dune-configurator"
   "ctypes" {<= "0.23.0"}
   "posix-socket" {<= "3.0.0"}
 ]

@@ -21,7 +21,7 @@ build: [
 depopts: ["mirage-xen-ocaml"]
 
 depends: [
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "configurator" {build & = "v0.11.0"}
   "ocaml" {>= "4.03.0"}
   "rresult" {>= "0.5.0" & <= "0.7.0"}

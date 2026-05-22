@@ -18,14 +18,14 @@ depends: [
   "yojson" {<= "3.0.0"}
   "stdlib-shims" {<= "0.3.0"}
   "ppx_yojson_conv_lib" {<= "v0.17.0"}
-  "dune-build-info" {<= "3.19.1"}
+  "dune-build-info"
   "dot-merlin-reader" {<= "5.4.1-503"}
   "csexp" {>= "1.2.3" & <= "1.5.2"}
   "result" {= "1.5"}
   "ocamlformat" {with-test & <= "0.27.0"}
   "ocamlfind" {>= "1.5.2" & <= "1.9.8"}
   "ocaml" {>= "4.06" & < "4.12"}
-  "dune" {>= "2.5.0" & <= "3.19.1"}
+  "dune" {>= "2.5.0"}
 ]
 dev-repo: "git+https://github.com/ocaml/ocaml-lsp.git"
 build: [

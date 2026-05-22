@@ -14,8 +14,8 @@ depends: [
   "base-threads" {= "base"}
   "base-unix" {= "base"}
   "camlidl" {<= "1.13"}
-  "dune" {>= "1.6" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "1.6"}
+  "dune-configurator"
   "conf-libfuse" {= "1"}
 ]
 x-ci-accept-failures: ["oraclelinux-7"]

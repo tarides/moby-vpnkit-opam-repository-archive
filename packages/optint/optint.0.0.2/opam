@@ -25,7 +25,7 @@ doc: "https://dinosaure.github.io/optint/"
 bug-reports: "https://github.com/dinosaure/optint/issues"
 depends: [
   "ocaml" {>= "4.03.0" & < "5.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
 ]
 build: [
   ["dune" "subst"]

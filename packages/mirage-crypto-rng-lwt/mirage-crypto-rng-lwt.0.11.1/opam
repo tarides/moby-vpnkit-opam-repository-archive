@@ -14,7 +14,7 @@ build: [ ["dune" "subst"] {dev}
 
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.7" & <= "3.19.1"}
+  "dune" {>= "2.7"}
   "duration" {<= "0.2.1"}
   "logs" {<= "0.8.0"}
   "mirage-crypto" {=version}

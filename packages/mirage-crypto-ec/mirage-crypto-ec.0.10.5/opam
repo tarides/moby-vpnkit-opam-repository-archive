@@ -26,10 +26,10 @@ doc: "https://mirage.github.io/mirage-crypto/doc"
 bug-reports: "https://github.com/mirage/mirage-crypto/issues"
 depends: [
   "conf-pkg-config" {build & <= "4"}
-  "dune" {>= "2.6" & <= "3.19.1"}
+  "dune" {>= "2.6"}
   "ocaml" {>= "4.08.0"}
   "cstruct" {>= "6.0.0" & <= "6.2.0"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune-configurator"
   "eqaf" {>= "0.7" & <= "0.10"}
   "mirage-crypto" {=version}
   "mirage-crypto-rng" {=version}

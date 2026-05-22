@@ -8,7 +8,7 @@ doc: "https://mirage.github.io/shared-memory-ring/"
 bug-reports: "https://github.com/mirage/shared-memory-ring/issues"
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "cstruct" {>= "6.0.0" & <= "6.2.0"}
   "ppx_cstruct" {>= "3.2.0" & <= "6.2.0"}
   "mirage-profile" {<= "0.9.1"}

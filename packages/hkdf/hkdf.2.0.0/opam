@@ -7,7 +7,7 @@ doc: "https://hannesm.github.io/ocaml-hkdf/doc"
 bug-reports: "https://github.com/hannesm/ocaml-hkdf/issues"
 depends: [
   "ocaml" {>= "4.07.0"}
-  "dune" {<= "3.19.1"}
+  "dune"
   "digestif" {>= "1.2.0" & <= "1.3.0"}
   "alcotest" {with-test & <= "1.9.0"}
   "ohex" {= "0.2.0"}

@@ -13,7 +13,7 @@ install: ["dune" "install"]
 
 depends: [
   "ocaml" { >= "4.05.0" & < "5.1" }
-  "dune" {>= "1.0" & <= "3.19.1"}
+  "dune" {>= "1.0"}
   "menhir" {< "20201122"}
   "ANSITerminal" {<= "0.8.5"}
   "fmt" {<= "0.10.0"}

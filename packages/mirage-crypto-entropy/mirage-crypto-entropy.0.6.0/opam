@@ -12,7 +12,7 @@ build: [
   ["dune" "runtest" "-p" name "-j" jobs] {with-test}
 ]
 depends: [
-  "dune" {>= "1.7.0" & <= "3.19.1"}
+  "dune" {>= "1.7.0"}
   "ocaml" {>= "4.07.0"}
   "cstruct" {>= "4.0.0" & <= "6.2.0"}
   "mirage-runtime" {>= "3.7.0" & < "3.8.0"}

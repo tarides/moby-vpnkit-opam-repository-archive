@@ -9,8 +9,8 @@ homepage: "https://github.com/xavierleroy/cryptokit"
 bug-reports: "https://github.com/xavierleroy/cryptokit/issues"
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.5" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "2.5"}
+  "dune-configurator"
   "zarith" {>= "1.4" & <= "1.14"}
   "conf-zlib" {= "1"}
   "conf-gmp-powm-sec" {<= "4"}

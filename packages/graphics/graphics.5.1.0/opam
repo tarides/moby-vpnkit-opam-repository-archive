@@ -16,8 +16,8 @@ homepage: "https://github.com/ocaml/graphics"
 doc: "https://ocaml.github.io/graphics/"
 bug-reports: "https://github.com/ocaml/graphics/issues"
 depends: [
-  "dune" {>= "2.0" & <= "3.19.1"}
-  "dune-configurator" {<= "3.19.1"}
+  "dune" {>= "2.0"}
+  "dune-configurator"
   "conf-libX11" {= "1"}
   "ocaml" {>= "4.09.0~~"}
   "conf-pkg-config" {<= "4"}

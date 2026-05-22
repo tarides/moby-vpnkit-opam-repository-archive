@@ -16,7 +16,7 @@ build: [
 ]
 depends: [
   "ocaml" {with-test & < "5.0"}
-  "dune" {>= "1.7.0" & <= "3.19.1"}
+  "dune" {>= "1.7.0"}
   "cstruct" {>= "3.5.0" & < "6.1.0"}
   "eqaf" {<= "0.10"}
   "ppx_deriving_yojson" {with-test & <= "3.10.0"}

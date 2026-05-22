@@ -14,7 +14,7 @@ bug-reports: "https://github.com/OCamlPro/alt-ergo/issues"
 available: opam-version >= "2.1.0"
 flags: [ avoid-version ]
 depends: [
-  "dune" {>= "3.0" & <= "3.19.1"}
+  "dune" {>= "3.0"}
   "alt-ergo" {= version}
   "alt-ergo-lib" {= version}
   "alt-ergo-parsers" {= version}

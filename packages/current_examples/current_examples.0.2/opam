@@ -29,7 +29,7 @@ depends: [
   "current_docker" {= version}
   "current_rpc" {= version}
   "capnp-rpc-unix" {>= "0.5" & < "2.0"}
-  "dune" {>= "1.9" & <= "3.19.1"}
+  "dune" {>= "1.9"}
 ]
 url {
   src:

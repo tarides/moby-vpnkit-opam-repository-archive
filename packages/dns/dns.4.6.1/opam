@@ -8,7 +8,7 @@ bug-reports: "https://github.com/mirage/ocaml-dns/issues"
 license: "BSD-2-Clause"
 
 depends: [
-  "dune" {>= "1.2.0" & <= "3.19.1"}
+  "dune" {>= "1.2.0"}
   "ocaml" {>= "4.07.0" & < "5.0"}
   "rresult" {<= "0.7.0"} "astring" {<= "0.8.5"} "fmt" {<= "0.10.0"} "logs" {<= "0.8.0"} "ptime" {<= "1.2.0"}
   "domain-name" {>= "0.3.0" & <= "0.4.1"}

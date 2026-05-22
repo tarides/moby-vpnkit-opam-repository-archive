@@ -13,7 +13,7 @@ doc: "https://mirage.github.io/ocaml-ipaddr/"
 bug-reports: "https://github.com/mirage/ocaml-ipaddr/issues"
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "1.9.0" & <= "3.19.1"}
+  "dune" {>= "1.9.0"}
   "ipaddr" {= version}
   "ipaddr-cstruct" {with-test & = version}
   "ounit2" {with-test & <= "2.2.7"}

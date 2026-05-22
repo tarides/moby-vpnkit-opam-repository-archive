@@ -9,7 +9,7 @@ license: "ISC"
 
 depends: [
   "ocaml" {>= "4.08.0"}
-  "dune" {>= "2.0.0" & <= "3.19.1"}
+  "dune" {>= "2.0.0"}
   "happy-eyeballs" {=version}
   "duration" {<= "0.2.1"}
   "dns-client" {>= "6.2.0" & < "7.0.0"}
